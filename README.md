@@ -20,7 +20,7 @@ I am interested in opportunities where I can apply my technical knowledge, work 
 
 <h3>Embedded systems & IoT</h3>
   
-![Arduino](https://img.shields.io/badge/Arduino-00979D?style=for-the-badge&logo=arduino&logoColor=white)
+[![Arduino](https://img.shields.io/badge/Arduino-00979D?logo=arduino&logoColor=white)](https://shashikanth0103.github.io/Portfolio/#skills)
 ![Espressif](https://img.shields.io/badge/ESP32-E7352C?style=for-the-badge&logo=espressif&logoColor=white)
 ![MQTT](https://img.shields.io/badge/MQTT-660066?style=for-the-badge&logo=mqtt&logoColor=white)
 
