@@ -70,8 +70,7 @@ I am interested in opportunities where I can apply my technical knowledge, work 
   
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/shashikanth-ks) 
 [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:shashikanthks017@gmail.com) 
-[![Portfolio](https://img.shields.io/badge/Portfolio-00C853?style=for-the-badge&logo=googlechrome&logoColor=white)](https://shashikanth0103.github.io/Portfolio/)
-
+[![Portfolio](https://img.shields.io/badge/Portfolio-00C853?logo=googlechrome&logoColor=white)](https://shashikanth0103.github.io/Portfolio/)
 
 
 
