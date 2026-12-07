@@ -6,36 +6,33 @@ I have also completed training in Cloud Computing, where I gained knowledge of A
 
 I am interested in opportunities where I can apply my technical knowledge, work on real-world projects, learn from experienced professionals, and grow as an engineer.
 
-<br><br>Open to connecting with other engineers and discussing DevOps, cloud infrastructure, or collaboration opportunities.<br><br>📧 **Email:** shashikanthks017@gmail.com  <br>🌐 **Portfolio:** [shashikanth0103.github.io/Portfolio](https://shashikanth0103.github.io/Portfolio/)  <br>💼 **LinkedIn:** [linkedin.com/in/shashikanth-ks](https://www.linkedin.com/in/shashikanth-ks)
-
-
 
 <h2>Tech Stack:</h2>
 
-<h3>Programming languages</h3>
+<h3>Programming Languages</h3>
 
-![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
-![Embedded C](https://img.shields.io/badge/Embedded_C-00979D?style=for-the-badge&logo=arduino&logoColor=white)
-![Python basics](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+[![C](https://img.shields.io/badge/C-00599C?logo=c&logoColor=white)](https://shashikanth0103.github.io/Portfolio/#skills)
+[![Embedded C](https://img.shields.io/badge/Embedded_C-00979D?logo=arduino&logoColor=white)](https://shashikanth0103.github.io/Portfolio/#skills)
+[![Python Basics](https://img.shields.io/badge/Python_Basics-3776AB?logo=python&logoColor=white)](https://shashikanth0103.github.io/Portfolio/#skills)
 
-<h3>Embedded systems & IoT</h3>
-  
+<h3>Embedded Systems & IoT</h3>
+
 [![Arduino](https://img.shields.io/badge/Arduino-00979D?logo=arduino&logoColor=white)](https://shashikanth0103.github.io/Portfolio/#skills)
-![Espressif](https://img.shields.io/badge/ESP32-E7352C?style=for-the-badge&logo=espressif&logoColor=white)
-![MQTT](https://img.shields.io/badge/MQTT-660066?style=for-the-badge&logo=mqtt&logoColor=white)
+[![ESP32](https://img.shields.io/badge/ESP32-E7352C?logo=espressif&logoColor=white)](https://shashikanth0103.github.io/Portfolio/#skills)
+[![MQTT](https://img.shields.io/badge/MQTT-660066?logo=mqtt&logoColor=white)](https://shashikanth0103.github.io/Portfolio/#skills)
 
 <h3>Cloud & AWS</h3>
 
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white)
-![AWS IoT](https://img.shields.io/badge/AWS_IoT-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white)
-![Jenkins](https://img.shields.io/badge/jenkins-%232C5263.svg?style=for-the-badge&logo=jenkins&logoColor=white)
+[![AWS](https://img.shields.io/badge/AWS-232F3E?logo=amazonaws&logoColor=white)](https://shashikanth0103.github.io/Portfolio/#skills)
+[![AWS IoT](https://img.shields.io/badge/AWS_IoT-232F3E?logo=amazonaws&logoColor=white)](https://shashikanth0103.github.io/Portfolio/#skills)
+[![Jenkins](https://img.shields.io/badge/Jenkins-2C5263?logo=jenkins&logoColor=white)](https://shashikanth0103.github.io/Portfolio/#skills)
 
-<h3>Development tools</h3>
+<h3>Development Tools</h3>
 
-![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) 
-![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
-![PowerShell](https://img.shields.io/badge/PowerShell-%235391FE.svg?style=for-the-badge&logo=powershell&logoColor=white)
+[![Git](https://img.shields.io/badge/Git-F05033?logo=git&logoColor=white)](https://shashikanth0103.github.io/Portfolio/#skills)
+[![GitHub](https://img.shields.io/badge/GitHub-181717?logo=github&logoColor=white)](https://shashikanth0103.github.io/Portfolio/#skills)
+[![VS Code](https://img.shields.io/badge/VS_Code-007ACC?logo=visualstudiocode&logoColor=white)](https://shashikanth0103.github.io/Portfolio/#skills)
+[![PowerShell](https://img.shields.io/badge/PowerShell-5391FE?logo=powershell&logoColor=white)](https://shashikanth0103.github.io/Portfolio/#skills)
 
 
 
