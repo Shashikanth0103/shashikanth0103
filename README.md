@@ -1,11 +1,4 @@
-## About Me
-
-I am an Electronics and Communication Engineering graduate with an interest in Embedded Systems, IoT, and Cloud Computing. I have hands-on experience working with Arduino Uno, ESP32, sensor and actuator interfacing, and Embedded C.
-
-I have also completed training in Cloud Computing, where I gained knowledge of AWS services, and networking. I enjoy learning new technologies and improving my technical skills through practical projects.
-
-I am interested in opportunities where I can apply my technical knowledge, work on real-world projects, learn from experienced professionals, and grow as an engineer.
-
+<p align="center"> <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=00D9FF&center=true&vCenter=true&width=600&lines=Exploring+Cloud+%26+Linux;Building+IoT+Projects;Experimenting+with+Automation;Learning+Something+New+Every+Day" /> </p> <h2 align="center"> Hi, I'm Shashikanth</h2> <p align="center"> I'm happiest when I understand what's happening behind the screen.<br> I build with ESP32 and microcontrollers, and I experiment with Linux.<br> I'm learning AWS and AI so my projects can go beyond a single board.<br> I'd rather ship a small working project than read about a big idea.<br> My goal: join hardware, software and cloud into something people can really use. </p>
 
 <h2>Tech Stack:</h2>
 
