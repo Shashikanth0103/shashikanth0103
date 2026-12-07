@@ -57,13 +57,6 @@ I am interested in opportunities where I can apply my technical knowledge, work 
 </p>
 
 <p align="center">
-  
-  ## 🌐 Socials:
-  
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/shashikanth-ks) 
-[![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:shashikanthks017@gmail.com) 
-[![Portfolio](https://img.shields.io/badge/Portfolio-Visit_My_Website-00C853?style=for-the-badge&logo=googlechrome&logoColor=white)](https://shashikanth0103.github.io/Portfolio/)
-
   <a href="https://github.com/Shashikanth0103/Agriculture-Drone">Agriculture Drone</a>
   &nbsp; • &nbsp;
   <a href="https://github.com/Shashikanth0103/Advanced-Vehicle-Headlight-Automation-with-Environmental-Sensing">Headlight Automation</a>
@@ -72,6 +65,14 @@ I am interested in opportunities where I can apply my technical knowledge, work 
   &nbsp; • &nbsp;
   <a href="https://github.com/Shashikanth0103/Job-Application-Tracker">Job Tracker</a>
 </p>
+  
+  ## 🌐 Socials:
+  
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/shashikanth-ks) 
+[![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:shashikanthks017@gmail.com) 
+[![Portfolio](https://img.shields.io/badge/Portfolio-Visit_My_Website-00C853?style=for-the-badge&logo=googlechrome&logoColor=white)](https://shashikanth0103.github.io/Portfolio/)
+
+
 
 
 
