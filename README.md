@@ -1,12 +1,19 @@
-<p align="center"> <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=00D9FF&center=true&vCenter=true&width=600&lines=Exploring+Cloud+%26+Linux;Building+IoT+Projects;Experimenting+with+Automation;Learning+Something+New+Every+Day" /></p>
-
-<h2 align="center">Hi, I'm Shashikanth </h2>
 
 <p align="center">
-  I'm an electronics and technology enthusiast who enjoys exploring how hardware and software work together. I work with ESP32, microcontrollers, and IoT projects, while building my knowledge of Linux, AWS, networking, and AI. I love experimenting, solving practical problems, and turning ideas into working projects. I'm especially interested in connecting embedded systems with cloud technologies to build smarter, real-world solutions.
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&pause=1000&color=00D9FF&center=true&vCenter=true&width=800&lines=Exploring+Cloud+%26+Linux;Building+IoT+Projects;Experimenting+with+Automation;Learning+Something+New+Every+Day" />
 </p>
 
-<h2>Tech Stack:</h2>
+<h1 align="center">Hi, I'm Shashikanth 👋</h1>
+
+<p align="center">
+  <strong>
+    I'm an electronics and technology enthusiast who enjoys exploring how hardware and software work together. I work with ESP32, microcontrollers, and IoT projects, while building my knowledge of Linux, AWS, networking, and AI. I love experimenting, solving practical problems, and turning ideas into working projects. I'm especially interested in connecting embedded systems with cloud technologies to build smarter, real-world solutions.
+  </strong>
+</p>
+
+<br>
+
+<h2>🛠️ Tech Stack</h2>
 
 <h3>Programming Languages</h3>
 
@@ -40,48 +47,29 @@
 [![VS Code](https://img.shields.io/badge/VS_Code-007ACC?logo=visualstudiocode&logoColor=white)](https://shashikanth0103.github.io/Portfolio/#skills)
 [![PowerShell](https://img.shields.io/badge/PowerShell-5391FE?logo=powershell&logoColor=white)](https://shashikanth0103.github.io/Portfolio/#skills)
 
+<br>
 
-
-##  Things I've Built
+<h2>🚀 Things I've Built</h2>
 
 <p align="center">
   <a href="https://github.com/Shashikanth0103/Agriculture-Drone">
-    <img src="https://github.com/Shashikanth0103/Agriculture-Drone/blob/main/image/Prototype_drone.jpeg" width="110" height="75" alt="Agriculture Drone"/>
+    <img src="https://github.com/Shashikanth0103/Agriculture-Drone/blob/main/image/Prototype_drone.jpeg" width="190" height="125" border="2" hspace="12" alt="Agriculture Drone"/>
   </a>
-  &nbsp;&nbsp;
-  
   <a href="https://github.com/Shashikanth0103/Advanced-Vehicle-Headlight-Automation-with-Environmental-Sensing">
-    <img src="https://github.com/Shashikanth0103/Advanced-Vehicle-Headlight-Automation-with-Environmental-Sensing/blob/main/Prototype%20Setup.jpg" width="110" height="75" alt="Headlight Automation"/>
+    <img src="https://github.com/Shashikanth0103/Advanced-Vehicle-Headlight-Automation-with-Environmental-Sensing/blob/main/Prototype%20Setup.jpg" width="190" height="125" border="2" hspace="12" alt="Headlight Automation"/>
   </a>
-  &nbsp;&nbsp;
-  
   <a href="https://github.com/Shashikanth0103/IOT-SYRINGE-INFUSION-PUMP-SYSTEM">
-    <img src="https://github.com/Shashikanth0103/IOT-SYRINGE-INFUSION-PUMP-SYSTEM/blob/main/Iot%20syringe%20pump%20system%20prototype.jpg" width="110" height="75" alt="IoT Infusion Pump"/>
+    <img src="https://github.com/Shashikanth0103/IOT-SYRINGE-INFUSION-PUMP-SYSTEM/blob/main/Iot%20syringe%20pump%20system%20prototype.jpg" width="190" height="125" border="2" hspace="12" alt="IoT Infusion Pump"/>
   </a>
-  &nbsp;&nbsp;
-  
   <a href="https://github.com/Shashikanth0103/Job-Application-Tracker">
-    <img src="https://github.com/Shashikanth0103/Job-Application-Tracker/blob/main/Images/webpage.png" width="110" height="75" alt="Job Tracker"/>
+    <img src="https://github.com/Shashikanth0103/Job-Application-Tracker/blob/main/Images/webpage.png" width="190" height="125" border="2" hspace="12" alt="Job Tracker"/>
   </a>
 </p>
 
-<p align="center">
-  <a href="https://github.com/Shashikanth0103/Agriculture-Drone">Agriculture Drone</a>
-  &nbsp; • &nbsp;
-  <a href="https://github.com/Shashikanth0103/Advanced-Vehicle-Headlight-Automation-with-Environmental-Sensing">Headlight Automation</a>
-  &nbsp; • &nbsp;
-  <a href="https://github.com/Shashikanth0103/IOT-SYRINGE-INFUSION-PUMP-SYSTEM">IoT Infusion Pump</a>
-  &nbsp; • &nbsp;
-  <a href="https://github.com/Shashikanth0103/Job-Application-Tracker">Job Tracker</a>
-</p>
-  
-  ## 🌐 Socials:
-  
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/shashikanth-ks) 
-[![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:shashikanthks017@gmail.com) 
+<br>
+
+<h2>🌐 Socials</h2>
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/shashikanth-ks)
+[![Email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:shashikanthks017@gmail.com)
 [![Portfolio](https://img.shields.io/badge/Portfolio-00C853?logo=googlechrome&logoColor=white)](https://shashikanth0103.github.io/Portfolio/)
-
-
-
-
-
