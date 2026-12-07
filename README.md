@@ -42,7 +42,7 @@
 
 
 
-## 🚀 Things I've Built
+##  Things I've Built
 
 <p align="center">
   <a href="https://github.com/Shashikanth0103/Agriculture-Drone">
