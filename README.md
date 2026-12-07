@@ -1,7 +1,6 @@
-<p align="center"> <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=00D9FF&center=true&vCenter=true&width=600&lines=Exploring+Cloud+%26+Linux;Building+IoT+Projects;Experimenting+with+Automation;Learning+Something+New+Every+Day" />
+<p align="center"> <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=00D9FF&center=true&vCenter=true&width=600&lines=Exploring+Cloud+%26+Linux;Building+IoT+Projects;Experimenting+with+Automation;Learning+Something+New+Every+Day" /></p>
 
-</p> <h2 align="center"> Hi, 
-<h2 align="center">Hey, I'm Shashikanth </h2>
+<h2 align="center">Hi, I'm Shashikanth </h2>
 
 <p align="center">
   I'm an electronics and technology enthusiast who enjoys exploring how hardware and software work together. I work with ESP32, microcontrollers, and IoT projects, while building my knowledge of Linux, AWS, networking, and AI. I love experimenting, solving practical problems, and turning ideas into working projects. I'm especially interested in connecting embedded systems with cloud technologies to build smarter, real-world solutions.
