@@ -46,19 +46,22 @@
 
 <p align="center">
   <a href="https://github.com/Shashikanth0103/Agriculture-Drone">
-    <img src="images/agriculture-drone.png" width="110" height="75" alt="Agriculture Drone"/>
+    <img src="https://github.com/Shashikanth0103/Agriculture-Drone/blob/main/image/Prototype_drone.jpeg" width="110" height="75" alt="Agriculture Drone"/>
   </a>
   &nbsp;&nbsp;
+  
   <a href="https://github.com/Shashikanth0103/Advanced-Vehicle-Headlight-Automation-with-Environmental-Sensing">
-    <img src="images/headlight-automation.png" width="110" height="75" alt="Headlight Automation"/>
+    <img src="[images/headlight-automation.png](https://github.com/Shashikanth0103/Advanced-Vehicle-Headlight-Automation-with-Environmental-Sensing/blob/main/Prototype%20Setup.jpg)" width="110" height="75" alt="Headlight Automation"/>
   </a>
   &nbsp;&nbsp;
+  
   <a href="https://github.com/Shashikanth0103/IOT-SYRINGE-INFUSION-PUMP-SYSTEM">
-    <img src="images/iot-infusion-pump.png" width="110" height="75" alt="IoT Infusion Pump"/>
+    <img src="[images/iot-infusion-pump.png](https://github.com/Shashikanth0103/IOT-SYRINGE-INFUSION-PUMP-SYSTEM/blob/main/Iot%20syringe%20pump%20system%20prototype.jpg)" width="110" height="75" alt="IoT Infusion Pump"/>
   </a>
   &nbsp;&nbsp;
+  
   <a href="https://github.com/Shashikanth0103/Job-Application-Tracker">
-    <img src="images/job-tracker.png" width="110" height="75" alt="Job Tracker"/>
+    <img src="[images/job-tracker.png](https://github.com/Shashikanth0103/Job-Application-Tracker/blob/main/Images/webpage.png)" width="110" height="75" alt="Job Tracker"/>
   </a>
 </p>
 
