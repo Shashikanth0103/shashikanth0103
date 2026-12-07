@@ -27,6 +27,13 @@ I am interested in opportunities where I can apply my technical knowledge, work 
 [![AWS IoT](https://img.shields.io/badge/AWS_IoT-232F3E?logo=amazonaws&logoColor=white)](https://shashikanth0103.github.io/Portfolio/#skills)
 [![Jenkins](https://img.shields.io/badge/Jenkins-2C5263?logo=jenkins&logoColor=white)](https://shashikanth0103.github.io/Portfolio/#skills)
 
+<h3>Linux & Networking</h3>
+
+[![Linux](https://img.shields.io/badge/Linux-FCC624?logo=linux&logoColor=black)](https://shashikanth0103.github.io/Portfolio/#skills)
+[![Ubuntu](https://img.shields.io/badge/Ubuntu-E95420?logo=ubuntu&logoColor=white)](https://shashikanth0103.github.io/Portfolio/#skills)
+[![Cisco](https://img.shields.io/badge/Cisco-1BA0D7?logo=cisco&logoColor=white)](https://shashikanth0103.github.io/Portfolio/#skills)
+[![Red Hat](https://img.shields.io/badge/Red_Hat-EE0000?logo=redhat&logoColor=white)](https://shashikanth0103.github.io/Portfolio/#skills)
+
 <h3>Development Tools</h3>
 
 [![Git](https://img.shields.io/badge/Git-F05033?logo=git&logoColor=white)](https://shashikanth0103.github.io/Portfolio/#skills)
